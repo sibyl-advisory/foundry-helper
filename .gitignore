@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+
+# Generated / local artifacts
+pipeline_*.json
+pipeline_*.py
+pipeline_all_info.json
+pipeline_builder_copy.json
+pipeline_transforms.py
+*.tmp
